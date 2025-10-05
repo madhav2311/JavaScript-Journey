@@ -1,0 +1,41 @@
+# Ignore compiled executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignore node_modules (if using Node.js)
+node_modules/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore build outputs
+dist/
+build/
+out/
+bin/
+obj/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment variables & configs
+.env
+*.local
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.swp
+
+# Ignore dependency & package locks (optional)
+# package-lock.json
+# yarn.lock
